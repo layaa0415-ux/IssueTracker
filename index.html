@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Issue Tracker</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+<h1>Issue Tracker</h1>
+
+<input type="text" id="title" placeholder="Issue Title">
+<input type="text" id="description" placeholder="Description">
+<button onclick="addIssue()">Add Issue</button>
+
+<br><br>
+
+<select id="filter" onchange="loadIssues()">
+  <option value="All">All</option>
+  <option value="Open">Open</option>
+  <option value="Closed">Closed</option>
+</select>
+
+<ul id="issueList"></ul>
+
+<script src="/script.js"></script>
+</body>
+</html>
+
+
